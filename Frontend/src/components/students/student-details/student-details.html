@@ -1,0 +1,19 @@
+<div class="page-card">
+  <h2 class="page-title">Student Details</h2>
+
+  <div>
+    <h5 class="mb-3"><strong>Name:</strong> {{ name }}</h5>
+    <p><strong>ID:</strong> {{ id }}</p>
+    <p><strong>Age:</strong> {{ age }}</p>
+
+    <div class="d-flex gap-2 mt-4">
+      <a [routerLink]="['/', routeName.STUDENTS, routeName.UPDATE_STUDENT, id]" class="btn btn-primary btn-main">✏️
+        Update</a>
+
+      <a [routerLink]="['/', routeName.STUDENTS, routeName.DELETE_STUDENT, id]" class="btn btn-danger btn-main">🗑️
+        Delete</a>
+
+      <a [routerLink]="['/', routeName.STUDENTS]" class="btn btn-secondary btn-main">🔙 Back</a>
+    </div>
+  </div>
+</div>

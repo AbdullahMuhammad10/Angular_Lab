@@ -1,0 +1,19 @@
+<div class="page-card">
+  <h2 class="page-title">Department Details</h2>
+
+  <div>
+    <h5 class="mb-3"><strong>Name:</strong> {{ name }}</h5>
+    <p><strong>ID:</strong> {{ id }}</p>
+    <p><strong>Location:</strong> {{ location }}</p>
+
+    <div class="d-flex gap-2 mt-4">
+      <a [routerLink]="['/',routeName.DEPARTMENTS,routeName.UPDATE_DEPARTMENT,id]" class="btn btn-primary btn-main">✏️
+        Update</a>
+
+      <a [routerLink]="['/',routeName.DEPARTMENTS,routeName.DELETE_DEPARTMENT,id]" class="btn btn-danger btn-main">🗑️
+        Delete</a>
+
+      <a [routerLink]="['/',routeName.DEPARTMENTS]" class="btn btn-secondary btn-main">🔙 Back</a>
+    </div>
+  </div>
+</div>

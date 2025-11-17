@@ -1,0 +1,41 @@
+<div class="section-header">
+  <h3 class="mb-0">Students</h3>
+  <a [routerLink]="[routesName.ADD_STUDENT]" class="btn btn-success btn-main">
+    ➕ Add Student
+  </a>
+</div>
+
+<div class="table-card">
+  <div class="table-responsive">
+    <table class="table table-hover align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (item of students; track $index) {
+        <tr>
+          <td>{{ item.id }}</td>
+          <td>{{ item.name }}</td>
+          <td>{{ item.age }}</td>
+          <td>
+            <div class="d-flex gap-2">
+              <a class="btn btn-primary btn-sm" [routerLink]="[routesName.UPDATE_STUDENT, item.id]">✏️ Update</a>
+
+              <a class="btn btn-danger btn-sm" [routerLink]="[routesName.DELETE_STUDENT, item.id]">🗑️ Delete</a>
+
+              <a class="btn btn-info btn-sm" [routerLink]="[routesName.STUDENT_DETAILS, item.id]">👁️ View</a>
+            </div>
+          </td>
+        </tr>
+        }
+      </tbody>
+
+    </table>
+  </div>
+</div>
